@@ -1,0 +1,246 @@
+13:13:42 | INFO    | ======================================================================
+13:13:42 | INFO    |  SCRAPER PARIWISATA SULAWESI SELATAN
+13:13:42 | INFO    |  Target per lokasi : 300 ulasan
+13:13:42 | INFO    |  Output            : reviews_sulsel.csv
+13:13:42 | INFO    | ======================================================================
+13:13:43 | INFO    | 
+[1/14] === Pantai Losari (Bahari) ===
+13:13:43 | INFO    | \u2192 Membuka: Pantai Losari Makassar
+13:16:03 | WARNING | Tab ulasan tidak ditemukan.
+13:16:03 | INFO    |    \u2713 Tersimpan 0 ulasan | total kumulatif: 0
+13:16:09 | INFO    | 
+[2/14] === Benteng Rotterdam (Sejarah) ===
+13:16:09 | INFO    | \u2192 Membuka: Fort Rotterdam Makassar
+13:16:22 | INFO    |    …terkumpul 10 ulasan
+13:16:27 | INFO    |    …terkumpul 30 ulasan
+13:16:33 | INFO    |    …terkumpul 70 ulasan
+13:16:37 | INFO    |    …terkumpul 90 ulasan
+13:16:41 | INFO    |    …terkumpul 110 ulasan
+13:16:46 | INFO    |    …terkumpul 140 ulasan
+13:16:51 | INFO    |    …terkumpul 170 ulasan
+13:16:56 | INFO    |    …terkumpul 190 ulasan
+13:17:04 | INFO    |    …terkumpul 220 ulasan
+13:17:10 | INFO    |    …terkumpul 250 ulasan
+13:17:14 | INFO    |    …terkumpul 270 ulasan
+13:17:18 | INFO    |    …terkumpul 280 ulasan
+13:17:24 | INFO    |    …terkumpul 300 ulasan
+13:17:44 | INFO    |    Mengekstrak 300 kartu ulasan…
+13:18:06 | INFO    |    \u2713 Tersimpan 122 ulasan | total kumulatif: 122
+13:18:13 | INFO    | 
+[3/14] === Masjid Kubah 99 (Religi) ===
+13:18:13 | INFO    | \u2192 Membuka: Masjid 99 Kubah Asmaul Husna Makassar
+13:18:27 | INFO    |    …terkumpul 10 ulasan
+13:18:34 | INFO    |    …terkumpul 50 ulasan
+13:18:41 | INFO    |    …terkumpul 80 ulasan
+13:18:47 | INFO    |    …terkumpul 100 ulasan
+13:18:52 | INFO    |    …terkumpul 110 ulasan
+13:18:59 | INFO    |    …terkumpul 150 ulasan
+13:19:05 | INFO    |    …terkumpul 180 ulasan
+13:19:12 | INFO    |    …terkumpul 210 ulasan
+13:19:16 | INFO    |    …terkumpul 230 ulasan
+13:19:22 | INFO    |    …terkumpul 250 ulasan
+13:19:29 | INFO    |    …terkumpul 280 ulasan
+13:19:36 | INFO    |    …terkumpul 310 ulasan
+13:20:02 | INFO    |    Mengekstrak 310 kartu ulasan…
+13:20:29 | INFO    |    \u2713 Tersimpan 166 ulasan | total kumulatif: 288
+13:20:35 | INFO    | 
+[4/14] === Karst Rammang-Rammang (Alam) ===
+13:20:35 | INFO    | \u2192 Membuka: Rammang Rammang Maros
+13:20:50 | INFO    |    …terkumpul 10 ulasan
+13:20:56 | INFO    |    …terkumpul 40 ulasan
+13:21:00 | INFO    |    …terkumpul 60 ulasan
+13:21:05 | INFO    |    …terkumpul 80 ulasan
+13:21:10 | INFO    |    …terkumpul 110 ulasan
+13:21:16 | INFO    |    …terkumpul 140 ulasan
+13:21:20 | INFO    |    …terkumpul 160 ulasan
+13:21:26 | INFO    |    …terkumpul 180 ulasan
+13:21:30 | INFO    |    …terkumpul 190 ulasan
+13:21:37 | INFO    |    …terkumpul 220 ulasan
+13:21:40 | INFO    |    …terkumpul 230 ulasan
+13:21:47 | INFO    |    …terkumpul 240 ulasan
+13:21:53 | INFO    |    …terkumpul 250 ulasan
+13:21:58 | INFO    |    …terkumpul 250 ulasan
+13:22:05 | INFO    |    …terkumpul 260 ulasan
+13:22:12 | INFO    |    …terkumpul 280 ulasan
+13:22:19 | INFO    |    …terkumpul 290 ulasan
+13:22:25 | INFO    |    …terkumpul 290 ulasan
+13:22:31 | INFO    |    …terkumpul 300 ulasan
+13:22:43 | INFO    |    Mengekstrak 310 kartu ulasan…
+13:23:11 | INFO    |    \u2713 Tersimpan 171 ulasan | total kumulatif: 459
+13:23:17 | INFO    | 
+[5/14] === Bantimurung (Alam) ===
+13:23:17 | INFO    | \u2192 Membuka: Taman Nasional Bantimurung Maros
+13:23:31 | INFO    |    …terkumpul 10 ulasan
+13:23:36 | INFO    |    …terkumpul 30 ulasan
+13:23:39 | INFO    |    …terkumpul 50 ulasan
+13:23:44 | INFO    |    …terkumpul 80 ulasan
+13:23:51 | INFO    |    …terkumpul 120 ulasan
+13:23:55 | INFO    |    …terkumpul 140 ulasan
+13:24:00 | INFO    |    …terkumpul 160 ulasan
+13:24:06 | INFO    |    …terkumpul 190 ulasan
+13:24:13 | INFO    |    …terkumpul 210 ulasan
+13:24:17 | INFO    |    …terkumpul 210 ulasan
+13:24:25 | INFO    |    …terkumpul 250 ulasan
+13:24:31 | INFO    |    …terkumpul 270 ulasan
+13:24:36 | INFO    |    …terkumpul 290 ulasan
+13:24:43 | INFO    |    …terkumpul 300 ulasan
+13:24:51 | INFO    |    Mengekstrak 310 kartu ulasan…
+13:25:19 | INFO    |    \u2713 Tersimpan 164 ulasan | total kumulatif: 623
+13:25:23 | INFO    | 
+[6/14] === Leang-Leang (Sejarah) ===
+13:25:23 | INFO    | \u2192 Membuka: Taman Prasejarah Leang-Leang Maros
+13:25:37 | INFO    |    …terkumpul 10 ulasan
+13:25:43 | INFO    |    …terkumpul 30 ulasan
+13:25:48 | INFO    |    …terkumpul 60 ulasan
+13:25:54 | INFO    |    …terkumpul 90 ulasan
+13:25:58 | INFO    |    …terkumpul 110 ulasan
+13:26:05 | INFO    |    …terkumpul 150 ulasan
+13:26:09 | INFO    |    …terkumpul 170 ulasan
+13:26:15 | INFO    |    …terkumpul 200 ulasan
+13:26:19 | INFO    |    …terkumpul 220 ulasan
+13:26:27 | INFO    |    …terkumpul 260 ulasan
+13:26:30 | INFO    |    …terkumpul 270 ulasan
+13:26:36 | INFO    |    …terkumpul 270 ulasan
+13:26:40 | INFO    |    …terkumpul 290 ulasan
+13:26:47 | INFO    |    …terkumpul 310 ulasan
+13:27:18 | INFO    |    Mengekstrak 310 kartu ulasan…
+13:27:42 | INFO    |    \u2713 Tersimpan 140 ulasan | total kumulatif: 763
+13:27:46 | INFO    | 
+[7/14] === Ke'te Kesu (Budaya) ===
+13:27:46 | INFO    | \u2192 Membuka: Kete Kesu Toraja Utara
+13:29:11 | WARNING | Tab ulasan tidak ditemukan.
+13:29:11 | INFO    |    \u2713 Tersimpan 0 ulasan | total kumulatif: 763
+13:29:18 | INFO    | 
+[8/14] === Londa (Budaya) ===
+13:29:18 | INFO    | \u2192 Membuka: Londa Toraja
+13:29:33 | INFO    |    …terkumpul 10 ulasan
+13:29:40 | INFO    |    …terkumpul 50 ulasan
+13:29:44 | INFO    |    …terkumpul 70 ulasan
+13:29:48 | INFO    |    …terkumpul 90 ulasan
+13:29:54 | INFO    |    …terkumpul 110 ulasan
+13:29:57 | INFO    |    …terkumpul 120 ulasan
+13:30:03 | INFO    |    …terkumpul 140 ulasan
+13:30:10 | INFO    |    …terkumpul 160 ulasan
+13:30:16 | INFO    |    …terkumpul 170 ulasan
+13:30:21 | INFO    |    …terkumpul 180 ulasan
+13:30:27 | INFO    |    …terkumpul 200 ulasan
+13:30:33 | INFO    |    …terkumpul 230 ulasan
+13:30:39 | INFO    |    …terkumpul 240 ulasan
+13:30:43 | INFO    |    …terkumpul 250 ulasan
+13:30:49 | INFO    |    …terkumpul 250 ulasan
+13:30:55 | INFO    |    …terkumpul 260 ulasan
+13:30:59 | INFO    |    …terkumpul 280 ulasan
+13:31:06 | INFO    |    …terkumpul 290 ulasan
+13:31:13 | INFO    |    …terkumpul 300 ulasan
+13:31:24 | INFO    |    Mengekstrak 310 kartu ulasan…
+13:31:53 | INFO    |    \u2713 Tersimpan 148 ulasan | total kumulatif: 911
+13:31:58 | INFO    | 
+[9/14] === Lolai Negeri di Atas Awan (Alam) ===
+13:31:58 | INFO    | \u2192 Membuka: Lolai Negeri di Atas Awan Toraja
+13:32:16 | INFO    |    …terkumpul 10 ulasan
+13:32:23 | INFO    |    …terkumpul 50 ulasan
+13:32:28 | INFO    |    …terkumpul 80 ulasan
+13:32:35 | INFO    |    …terkumpul 120 ulasan
+13:32:41 | INFO    |    …terkumpul 150 ulasan
+13:32:48 | INFO    |    …terkumpul 180 ulasan
+13:32:53 | INFO    |    …terkumpul 200 ulasan
+13:32:58 | INFO    |    …terkumpul 210 ulasan
+13:33:02 | INFO    |    …terkumpul 210 ulasan
+13:33:09 | INFO    |    …terkumpul 220 ulasan
+13:33:16 | INFO    |    …terkumpul 220 ulasan
+13:33:22 | INFO    |    …terkumpul 240 ulasan
+13:33:28 | INFO    |    …terkumpul 260 ulasan
+13:33:31 | INFO    |    …terkumpul 270 ulasan
+13:33:38 | INFO    |    …terkumpul 280 ulasan
+13:33:42 | INFO    |    …terkumpul 300 ulasan
+13:33:53 | INFO    |    Mengekstrak 300 kartu ulasan…
+13:34:14 | INFO    |    \u2713 Tersimpan 125 ulasan | total kumulatif: 1036
+13:34:22 | INFO    | 
+[10/14] === Pantai Bira (Bahari) ===
+13:34:22 | INFO    | \u2192 Membuka: Pantai Tanjung Bira Bulukumba
+13:34:36 | INFO    |    …terkumpul 10 ulasan
+13:34:41 | INFO    |    …terkumpul 40 ulasan
+13:34:48 | INFO    |    …terkumpul 80 ulasan
+13:34:54 | INFO    |    …terkumpul 110 ulasan
+13:35:00 | INFO    |    …terkumpul 140 ulasan
+13:35:05 | INFO    |    …terkumpul 170 ulasan
+13:35:10 | INFO    |    …terkumpul 190 ulasan
+13:35:16 | INFO    |    …terkumpul 220 ulasan
+13:35:24 | INFO    |    …terkumpul 240 ulasan
+13:35:32 | INFO    |    …terkumpul 240 ulasan
+13:35:36 | INFO    |    …terkumpul 250 ulasan
+13:35:42 | INFO    |    …terkumpul 270 ulasan
+13:35:50 | INFO    |    …terkumpul 300 ulasan
+13:35:51 | INFO    |    Mengekstrak 300 kartu ulasan…
+13:36:23 | INFO    |    \u2713 Tersimpan 170 ulasan | total kumulatif: 1206
+13:36:28 | INFO    | 
+[11/14] === Titik Nol Bulukumba (Bahari) ===
+13:36:28 | INFO    | \u2192 Membuka: Titik Nol Bulukumba
+13:36:39 | INFO    |    …terkumpul 10 ulasan
+13:36:44 | INFO    |    …terkumpul 30 ulasan
+13:36:48 | INFO    |    …terkumpul 50 ulasan
+13:36:55 | INFO    |    …terkumpul 90 ulasan
+13:36:59 | INFO    |    …terkumpul 120 ulasan
+13:37:06 | INFO    |    …terkumpul 160 ulasan
+13:37:13 | INFO    |    …terkumpul 190 ulasan
+13:37:18 | INFO    |    …terkumpul 210 ulasan
+13:37:23 | INFO    |    …terkumpul 210 ulasan
+13:37:29 | INFO    |    …terkumpul 240 ulasan
+13:37:33 | INFO    |    …terkumpul 250 ulasan
+13:37:41 | INFO    |    …terkumpul 270 ulasan
+13:37:49 | INFO    |    …terkumpul 270 ulasan
+13:37:55 | INFO    |    …terkumpul 290 ulasan
+13:38:02 | INFO    |    …terkumpul 310 ulasan
+13:38:27 | INFO    |    Mengekstrak 310 kartu ulasan…
+13:38:53 | INFO    |    \u2713 Tersimpan 138 ulasan | total kumulatif: 1344
+13:39:00 | INFO    | 
+[12/14] === Apparalang (Bahari) ===
+13:39:00 | INFO    | \u2192 Membuka: Tebing Apparalang Bulukumba
+13:39:12 | INFO    |    …terkumpul 10 ulasan
+13:39:16 | INFO    |    …terkumpul 30 ulasan
+13:39:20 | INFO    |    …terkumpul 50 ulasan
+13:39:26 | INFO    |    …terkumpul 90 ulasan
+13:39:30 | INFO    |    …terkumpul 120 ulasan
+13:39:34 | INFO    |    …terkumpul 140 ulasan
+13:39:37 | INFO    |    …terkumpul 160 ulasan
+13:39:42 | INFO    |    …terkumpul 180 ulasan
+13:39:49 | INFO    |    …terkumpul 210 ulasan
+13:39:55 | INFO    |    …terkumpul 230 ulasan
+13:40:01 | INFO    |    …terkumpul 240 ulasan
+13:40:08 | INFO    |    …terkumpul 250 ulasan
+13:40:14 | INFO    |    …terkumpul 270 ulasan
+13:40:21 | INFO    |    …terkumpul 300 ulasan
+13:40:32 | INFO    |    Mengekstrak 300 kartu ulasan…
+13:40:56 | INFO    |    \u2713 Tersimpan 141 ulasan | total kumulatif: 1485
+13:41:01 | INFO    | 
+[13/14] === Malino Highlands (Alam) ===
+13:41:01 | INFO    | \u2192 Membuka: Malino Highlands Gowa
+13:41:32 | INFO    | Sort newest dilewati (tidak tersedia).
+13:41:32 | INFO    |    …terkumpul 10 ulasan
+13:41:38 | INFO    |    …terkumpul 40 ulasan
+13:41:43 | INFO    |    …terkumpul 70 ulasan
+13:41:47 | INFO    |    …terkumpul 90 ulasan
+13:41:51 | INFO    |    …terkumpul 110 ulasan
+13:41:58 | INFO    |    …terkumpul 140 ulasan
+13:42:02 | INFO    |    …terkumpul 160 ulasan
+13:42:09 | INFO    |    …terkumpul 190 ulasan
+13:42:16 | INFO    |    …terkumpul 210 ulasan
+13:42:23 | INFO    |    …terkumpul 220 ulasan
+13:42:28 | INFO    |    …terkumpul 240 ulasan
+13:42:34 | INFO    |    …terkumpul 260 ulasan
+13:42:38 | INFO    |    …terkumpul 280 ulasan
+13:42:44 | INFO    |    …terkumpul 300 ulasan
+13:43:08 | INFO    |    Mengekstrak 300 kartu ulasan…
+13:43:43 | INFO    | ======================================================================
+13:43:43 | INFO    |  SELESAI. Total ulasan terkumpul: 1485
+13:43:43 | INFO    |  File  : C:\web scraping parawisata\reviews_sulsel.csv
+13:43:43 | INFO    | ======================================================================
+Traceback (most recent call last):
+  File "C:\web scraping parawisata\scraper_pariwisata.py", line 481, in <module>
+    run(
+  File "C:\web scraping parawisata\scraper_pariwisata.py", line 452, in run
+    append_to_csv(output_csv, rows)
+  File "C:\web scraping parawisata\scraper_pariwisata.py", line 392, in append_to_csv
+    with open(path, "a", newline="", encoding="utf-8-sig") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'reviews_sulsel.csv'
