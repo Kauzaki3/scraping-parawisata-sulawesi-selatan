@@ -1,0 +1,25 @@
+kabupaten_kota,jun_2024_ribu,mei_2025_ribu,jun_2025_ribu,jan_jun_2024_ribu,jan_jun_2025_ribu,perubahan_yoy_persen,perubahan_mom_persen,perubahan_kumulatif_persen,arah_perjalanan,provinsi,total_ulasan_online,skor_sentimen_positif,avg_rating,n_destinasi
+Kep. Selayar,12.54,17.79,20.89,84.81,120.98,66.59,17.43,42.65,Tujuan,Sulawesi Selatan,122,98.36,4.79,8
+Bulukumba,124.58,118.78,155.55,778.04,906.25,24.86,30.96,16.48,Tujuan,Sulawesi Selatan,157,93.63,4.65,8
+Bantaeng,50.67,59.87,71.61,298.71,420.69,41.33,19.61,40.84,Tujuan,Sulawesi Selatan,80,96.25,4.51,4
+Jeneponto,99.49,104.82,130.47,559.67,735.77,31.14,24.47,31.46,Tujuan,Sulawesi Selatan,60,93.33,4.5,3
+Takalar,104.44,123.26,126.81,546.23,722.0,21.42,2.88,32.18,Tujuan,Sulawesi Selatan,60,91.67,4.53,3
+Gowa,359.68,475.72,475.3,2047.05,2834.76,32.15,-0.09,38.48,Tujuan,Sulawesi Selatan,160,89.38,4.49,8
+Sinjai,79.82,67.8,87.06,475.43,524.2,9.07,28.41,10.26,Tujuan,Sulawesi Selatan,40,92.5,4.53,2
+Maros,204.96,215.62,231.38,1150.16,1385.71,12.89,7.31,20.48,Tujuan,Sulawesi Selatan,64,95.31,4.67,4
+Pangkep,84.5,80.41,96.45,493.79,521.11,14.14,19.95,5.53,Tujuan,Sulawesi Selatan,126,92.86,4.56,7
+Barru,66.76,65.6,80.19,373.31,427.21,20.12,22.24,14.44,Tujuan,Sulawesi Selatan,78,94.87,4.59,4
+Bone,159.28,146.82,206.87,981.52,1148.73,29.88,40.9,17.04,Tujuan,Sulawesi Selatan,68,80.88,4.15,4
+Soppeng,79.78,62.81,94.41,461.83,493.76,18.34,50.31,6.91,Tujuan,Sulawesi Selatan,40,80.0,4.3,2
+Wajo,123.21,109.44,145.29,737.76,813.82,17.92,32.76,10.31,Tujuan,Sulawesi Selatan,34,94.12,4.56,2
+Sidrap,108.58,99.79,112.93,661.39,662.4,4.01,13.17,0.15,Tujuan,Sulawesi Selatan,40,90.0,4.5,2
+Pinrang,107.42,100.91,126.4,618.37,696.43,17.67,25.26,12.62,Tujuan,Sulawesi Selatan,60,81.67,4.0,3
+Enrekang,79.7,58.4,84.43,470.2,475.41,5.93,44.57,1.11,Tujuan,Sulawesi Selatan,60,91.67,4.55,3
+Luwu,107.31,90.58,112.49,711.04,653.7,4.83,24.19,-8.06,Tujuan,Sulawesi Selatan,12,91.67,4.83,1
+Tana Toraja,83.17,67.63,78.85,539.23,497.31,-5.19,16.59,-7.77,Tujuan,Sulawesi Selatan,137,93.43,4.58,7
+Luwu Utara,74.92,62.18,81.62,493.83,494.24,8.94,31.26,0.08,Tujuan,Sulawesi Selatan,32,93.75,4.41,2
+Luwu Timur,68.41,64.37,79.46,460.62,459.38,16.15,23.44,-0.27,Tujuan,Sulawesi Selatan,68,95.59,4.62,4
+Toraja Utara,87.26,69.72,79.77,548.2,513.23,-8.58,14.41,-6.38,Tujuan,Sulawesi Selatan,80,96.25,4.78,4
+Makassar,688.94,918.08,827.7,4401.39,5286.1,20.14,-9.84,20.1,Tujuan,Sulawesi Selatan,218,87.16,4.42,11
+Parepare,83.83,84.18,86.63,503.99,545.66,3.34,2.91,8.27,Tujuan,Sulawesi Selatan,40,82.5,4.2,2
+Palopo,106.12,116.43,106.73,685.77,701.8,0.57,-8.33,2.34,Tujuan,Sulawesi Selatan,52,80.77,4.15,3

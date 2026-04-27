@@ -1,0 +1,102 @@
+﻿location_name,kabupaten_kota,location_category,avg_rating,n_reviews,pct_positive,pct_negative,cluster_id,distance_to_centroid
+Agrowisata Pango-Pango,Tana Toraja,Alam,4.35,20,0.9,0.05,0,0.8524
+Air Terjun Bissappu,Bantaeng,Alam,4.75,20,1.0,0.0,0,1.0266
+Air Terjun Latuppa,Palopo,Alam,4.6,20,0.95,0.05,0,0.6859
+Air Terjun Mata Buntu,Luwu Timur,Alam,4.8,20,1.0,0.0,0,1.1121
+Air Terjun Takapala,Gowa,Alam,4.6,20,0.9,0.0,0,0.3976
+Air Terjun Tama'lulua,Jeneponto,Alam,4.7,20,0.95,0.0,0,0.6384
+Air Terjun Temmende,Bone,Alam,4.75,8,1.0,0.0,6,1.1732
+Apparalang,Bulukumba,Bahari,4.65,20,0.95,0.0,2,0.5213
+Bantimurung,Maros,Alam,4.3,20,0.85,0.05,0,1.1135
+Batu Siping,Jeneponto,Alam,4.4,20,0.85,0.05,0,0.9427
+Batutumonga,Toraja Utara,Alam,4.55,20,0.85,0.0,0,0.6786
+Benteng Rotterdam,Makassar,Sejarah,4.95,20,1.0,0.0,7,1.9968
+Benteng Somba Opu,Gowa,Sejarah,3.75,20,0.55,0.1,7,3.728
+Bori Kalimbuang,Toraja Utara,Budaya,4.9,20,1.0,0.0,4,1.3977
+Bugis Waterpark,Makassar,Hiburan,4.45,20,0.8,0.05,3,0.6594
+Buntu Burake,Tana Toraja,Religi,4.8,20,1.0,0.0,5,0.7395
+Buntu Kabobong,Enrekang,Alam,4.8,20,0.95,0.0,0,0.8551
+Butta Toa,Bantaeng,Budaya,4.5,20,0.95,0.05,4,0.7074
+Buttu Macca,Enrekang,Alam,4.5,20,0.9,0.0,0,0.4145
+Celebes Canyon,Barru,Alam,4.55,20,0.95,0.0,0,0.4882
+Danau Tempe,Wajo,Alam,4.35,20,0.9,0.1,0,1.6543
+Danau Towuti,Luwu Timur,Alam,4.35,20,0.9,0.0,0,0.7132
+Dante Pine,Enrekang,Alam,4.35,20,0.85,0.05,0,1.0214
+Ekowisata Lantebung,Makassar,Alam,3.5217391304347827,23,0.6521739130434783,0.2608695652173913,1,3.2856
+Gua Balira,Kep. Selayar,Alam,4.846153846153846,13,1.0,0.0,6,1.7013
+Gua Mampu,Bone,Alam,4.45,20,0.9,0.05,0,0.6781
+Helena Sky Bridge,Maros,Alam,5.0,4,1.0,0.0,6,1.6596
+Hutan Kota Jompie,Parepare,Alam,4.4,20,0.9,0.0,0,0.5951
+Hutan Pinus Batulappa,Pangkep,Alam,4.3,20,0.85,0.0,0,1.0109
+Hutan Pinus Malino,Gowa,Alam,4.3,20,0.85,0.05,0,1.1135
+Hutan Pinus Rombeng,Bantaeng,Alam,4.6,20,0.9,0.0,0,0.3976
+Kambira,Tana Toraja,Budaya,4.0588235294117645,17,0.7647058823529411,0.17647058823529413,4,3.3951
+Lappa Laona,Barru,Alam,4.8,20,1.0,0.0,0,1.1121
+Leang Lonrong,Pangkep,Alam,4.5,20,0.95,0.0,0,0.516
+Leang-Leang,Maros,Sejarah,4.75,20,0.95,0.0,7,1.3532
+Lembah Biru,Gowa,Alam,5.0,20,1.0,0.0,0,1.5461
+Lembah Ramma,Gowa,Alam,4.9,20,1.0,0.0,0,1.315
+Lembah Rumbia,Jeneponto,Alam,4.4,20,0.85,0.05,0,0.9427
+Lembanna,Gowa,Alam,4.3,20,0.85,0.05,0,1.1135
+Lolai Negeri di Atas Awan,Toraja Utara,Alam,4.75,20,0.9,0.0,0,0.6737
+Londa,Toraja Utara,Budaya,4.9,20,1.0,0.0,4,1.3977
+Makam Suaya,Tana Toraja,Sejarah,4.45,20,0.85,0.05,7,0.2302
+Malino Highlands,Gowa,Alam,5.0,20,1.0,0.0,0,1.5461
+Mangrove Tongke-Tongke,Sinjai,Alam,4.55,20,0.9,0.0,0,0.3793
+Masjid Kubah 99,Makassar,Religi,4.6,20,0.85,0.0,5,0.7395
+Museum Balla Lompoa,Gowa,Sejarah,4.1,20,0.85,0.1,7,1.5584
+Museum Kota Makassar,Makassar,Sejarah,4.85,20,1.0,0.0,7,1.8083
+Ollon,Tana Toraja,Alam,4.95,20,1.0,0.0,0,1.4278
+PLTB Sidrap,Sidrap,Alam,4.5,20,0.9,0.05,0,0.6243
+Pantai Akkarena,Makassar,Bahari,3.8,20,0.6,0.15,1,0.8513
+Pantai Ammani,Pinrang,Bahari,4.3,20,0.85,0.05,2,1.281
+Pantai Bara,Bulukumba,Bahari,4.5,20,0.9,0.05,2,0.6947
+Pantai Bira,Bulukumba,Bahari,4.75,20,0.95,0.0,2,0.6508
+Pantai Galesong,Takalar,Bahari,4.6,20,0.9,0.0,2,0.5456
+Pantai Ide,Luwu Timur,Bahari,4.55,20,0.9,0.05,2,0.641
+Pantai Labombo,Palopo,Bahari,3.7,20,0.5,0.1,1,1.9009
+Pantai Layar Putih,Makassar,Bahari,3.8,20,0.7,0.2,1,1.164
+Pantai Liang Kareta,Kep. Selayar,Bahari,5.0,2,1.0,0.0,6,2.5542
+Pantai Lowita,Pinrang,Bahari,4.25,20,0.8,0.05,2,1.6686
+Pantai Mandala Ria,Bulukumba,Bahari,4.75,20,1.0,0.0,2,0.8922
+Pantai Marina,Bantaeng,Bahari,4.2,20,0.95,0.05,2,1.3266
+Pantai Paputo,Parepare,Bahari,4.0,20,0.75,0.1,1,1.5667
+Pantai Pinang,Kep. Selayar,Bahari,4.857142857142857,14,0.9285714285714286,0.0,2,1.7126
+Pantai Punagaan,Kep. Selayar,Bahari,4.7,20,1.0,0.0,2,0.8361
+Pantai Samboang,Bulukumba,Bahari,4.25,20,0.75,0.05,2,2.014
+Pantai Tete,Bone,Bahari,4.05,20,0.7,0.05,1,2.2146
+Pantai Topejawa,Takalar,Bahari,4.4,20,0.9,0.05,2,0.8675
+Pemandian Sulili,Pinrang,Alam,3.45,20,0.6,0.2,1,2.6646
+Permandian Batupapan,Luwu,Alam,4.833333333333333,12,1.0,0.0,6,1.5002
+Permandian Citta,Soppeng,Alam,4.3,20,0.8,0.0,0,1.3227
+Permandian Lejja,Soppeng,Alam,4.3,20,0.85,0.05,0,1.1135
+Permandian Tamboke,Luwu Utara,Alam,4.15,20,0.8,0.05,0,1.6765
+Pulau Bahuluang,Kep. Selayar,Bahari,5.0,14,1.0,0.0,2,2.0266
+Pulau Bulupoloe,Luwu Timur,Bahari,5.0,8,1.0,0.0,6,1.8142
+Pulau Camba-Cambang,Pangkep,Bahari,4.375,16,0.75,0.0,2,2.0418
+Pulau Cangke,Pangkep,Bahari,4.6,20,1.0,0.0,2,0.7948
+Pulau Dutungan,Barru,Bahari,4.4,20,0.9,0.05,2,0.8675
+Pulau Gusung Selayar,Kep. Selayar,Bahari,4.473684210526316,19,0.9473684210526315,0.05263157894736842,2,0.7149
+Pulau Kapoposang,Pangkep,Bahari,4.65,20,0.9,0.05,2,0.6277
+Pulau Kodingareng Keke,Makassar,Bahari,4.5,20,0.85,0.1,2,1.6757
+Pulau Langkai,Makassar,Bahari,4.866666666666666,15,1.0,0.0,2,1.6172
+Pulau Lanjukang,Makassar,Bahari,4.9,20,1.0,0.0,2,1.1576
+Pulau Larearea,Sinjai,Bahari,4.5,20,0.9,0.1,2,1.5357
+Pulau Libukang,Palopo,Bahari,4.166666666666667,12,0.8333333333333334,0.16666666666666666,1,2.9192
+Pulau Liukang Loe,Bulukumba,Bahari,4.85,20,1.0,0.0,2,1.0566
+Pulau Pannikiang,Barru,Bahari,4.611111111111111,18,0.9444444444444444,0.0,2,0.5787
+Pulau Samalona,Makassar,Bahari,4.6,20,0.95,0.0,2,0.509
+Pulau Sanrobengi,Takalar,Bahari,4.6,20,0.95,0.0,2,0.509
+Pulau Satando,Pangkep,Bahari,5.0,8,1.0,0.0,6,1.8142
+Pulau Saugi,Pangkep,Bahari,4.7272727272727275,22,1.0,0.0,2,1.1369
+Pulau Tinabo,Kep. Selayar,Bahari,4.8,20,0.95,0.0,2,0.7501
+Puncak Bila,Sidrap,Hiburan,4.5,20,0.9,0.1,3,0.6594
+Rammang-Rammang,Maros,Alam,4.9,20,1.0,0.0,0,1.315
+Rumah Terapung Tempe,Wajo,Budaya,4.857142857142857,14,1.0,0.0,4,1.6558
+Sarira Puncak,Tana Toraja,Alam,4.95,20,1.0,0.0,0,1.4278
+Sungai Meli,Luwu Utara,Alam,4.833333333333333,12,1.0,0.0,6,1.5002
+TN Taka Bonerate,Kep. Selayar,Bahari,4.9,20,1.0,0.0,2,1.1576
+Tanah Beru,Bulukumba,Budaya,4.647058823529412,17,0.9411764705882353,0.058823529411764705,4,0.3545
+Tanjung Pallette,Bone,Bahari,3.7,20,0.6,0.15,1,0.8983
+Tilanga,Tana Toraja,Alam,4.4,20,0.9,0.0,0,0.5951
+Titik Nol Bulukumba,Bulukumba,Bahari,4.8,20,1.0,0.0,2,0.9671

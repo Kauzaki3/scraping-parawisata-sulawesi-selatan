@@ -1,0 +1,424 @@
+<table border="1" width="100%">
+    <thead class="thead-dark">
+        <tr class="">
+            <th scope="col" class="text-center">#</th>
+            <th scope="col">Kode</th>
+            <th scope="col">Variabel</th>
+                                                <th scope="col" class="text-center">Alam</th>
+                                    <th scope="col" class="text-center">Buatan</th>
+                                    <th scope="col" class="text-center">Budaya / Event</th>
+                                        <th scope="col" class="text-center">Satuan</th>
+            <th scope="col" class="text-center">Tahun</th>
+        </tr>
+    </thead>
+    <tbody>
+                                <tr>
+                <th scope="row" class="text-center">1</th>
+                <td>7301</td>
+                <td>KABUPATEN KEPULAUAN SELAYAR</td>
+                                                                                                                
+                            <td class="text-center">16</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">2</th>
+                <td>7302</td>
+                <td>KABUPATEN BULUKUMBA</td>
+                                                                                                                
+                            <td class="text-center">26</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">3</th>
+                <td>7303</td>
+                <td>KABUPATEN BANTAENG</td>
+                                                                                                                
+                            <td class="text-center">10</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">4</th>
+                <td>7304</td>
+                <td>KABUPATEN JENEPONTO</td>
+                                                                                                                
+                            <td class="text-center">6</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">5</th>
+                <td>7305</td>
+                <td>KABUPATEN TAKALAR</td>
+                                                                                                                
+                            <td class="text-center">13</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">6</th>
+                <td>7306</td>
+                <td>KABUPATEN GOWA</td>
+                                                                                                                
+                            <td class="text-center">21</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">7</th>
+                <td>7307</td>
+                <td>KABUPATEN SINJAI</td>
+                                                                                                                
+                            <td class="text-center">51</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">8</th>
+                <td>7309</td>
+                <td>KABUPATEN MAROS</td>
+                                                                                                                
+                            <td class="text-center">18</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">9</th>
+                <td>7310</td>
+                <td>KABUPATEN PANGKAJENE DAN KEPULAUAN</td>
+                                                                                                                
+                            <td class="text-center">27</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">10</th>
+                <td>7311</td>
+                <td>KABUPATEN BARRU</td>
+                                                                                                                
+                            <td class="text-center">61</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">11</th>
+                <td>7308</td>
+                <td>KABUPATEN BONE</td>
+                                                                                                                
+                            <td class="text-center">68</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">12</th>
+                <td>7312</td>
+                <td>KABUPATEN SOPPENG</td>
+                                                                                                                
+                            <td class="text-center">22</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">13</th>
+                <td>7313</td>
+                <td>KABUPATEN WAJO</td>
+                                                                                                                
+                            <td class="text-center">40</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">14</th>
+                <td>7314</td>
+                <td>KABUPATEN SIDENRENG RAPPANG</td>
+                                                                                                                
+                            <td class="text-center">15</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">15</th>
+                <td>7315</td>
+                <td>KABUPATEN PINRANG</td>
+                                                                                                                
+                            <td class="text-center">17</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">16</th>
+                <td>7316</td>
+                <td>KABUPATEN ENREKANG</td>
+                                                                                                                
+                            <td class="text-center">9</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">17</th>
+                <td>7317</td>
+                <td>KABUPATEN LUWU</td>
+                                                                                                                
+                            <td class="text-center">24</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">18</th>
+                <td>7318</td>
+                <td>KABUPATEN TANA TORAJA</td>
+                                                                                                                
+                            <td class="text-center">33</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">19</th>
+                <td>7322</td>
+                <td>KABUPATEN LUWU UTARA</td>
+                                                                                                                
+                            <td class="text-center">9</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">20</th>
+                <td>7324</td>
+                <td>KABUPATEN LUWU TIMUR</td>
+                                                                                                                
+                            <td class="text-center">8</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">21</th>
+                <td>7326</td>
+                <td>KABUPATEN TORAJA UTARA</td>
+                                                                                                                
+                            <td class="text-center">307</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">22</th>
+                <td>7371</td>
+                <td>KOTA MAKASSAR</td>
+                                                                                                                
+                            <td class="text-center">57</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">23</th>
+                <td>7372</td>
+                <td>KOTA PAREPARE</td>
+                                                                                                                
+                            <td class="text-center">39</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+                                <tr>
+                <th scope="row" class="text-center">24</th>
+                <td>7373</td>
+                <td>KOTA PALOPO</td>
+                                                                                                                
+                            <td class="text-center">29</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                                                                        
+                            <td class="text-center">0</td>
+                            
+                                                                            <td class="text-center">Unit</td>
+                
+                <td class="text-center">2020</td>
+            </tr>
+            </tbody>
+</table>

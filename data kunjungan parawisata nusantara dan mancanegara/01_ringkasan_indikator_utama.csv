@@ -1,0 +1,8 @@
+periode,provinsi,indikator,nilai,satuan,mom_persen,yoy_persen
+2025-06,Sulawesi Selatan,wisman_kunjungan,1959.0,kunjungan,33.45,79.4
+2025-06,Sulawesi Selatan,tpk_hotel_bintang,42.99,persen,2.0,-9.22
+2025-06,Sulawesi Selatan,tpk_hotel_non_bintang,18.41,persen,0.05,-0.75
+2025-06,Sulawesi Selatan,rlm_hotel_bintang,1.42,malam,0.1,-0.35
+2025-06,Sulawesi Selatan,wisnus_tujuan_sulsel,3699.29,ribu_perjalanan,9.41,17.61
+2025-06,Sulawesi Selatan,wisnus_asal_sulsel,3680.01,ribu_perjalanan,8.91,21.23
+2025-06,Sulawesi Selatan,wisnas_bandara_hasanuddin,13429.0,kunjungan,319.0,87.01

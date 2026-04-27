@@ -39,7 +39,7 @@ DESTINATIONS: List[Dict[str, str]] = [
     # --- MAKASSAR (Urban & Maritim) ---
     {"name": "Pantai Losari", "query": "https://www.google.com/maps?cid=14435850406001007883", "category": "Bahari"},
     {"name": "Benteng Rotterdam", "query": "Fort Rotterdam Makassar", "category": "Sejarah"},
-    {"name": "Masjid Kubah 99", "query": "Masid 99 Kubah Asmaul Husna Makassar", "category": "Religi"},
+    {"name": "Masjid Kubah 99", "query": "Masjid 99 Kubah Asmaul Husna Makassar", "category": "Religi"},
     {"name": "Pulau Samalona", "query": "Pulau Samalona Makassar", "category": "Bahari"},
     {"name": "Pulau Kodingareng Keke", "query": "Pulau Kodingareng Keke", "category": "Bahari"},
     {"name": "Pulau Lanjukang", "query": "Pulau Lanjukang Makassar", "category": "Bahari"},
@@ -178,7 +178,11 @@ class GoogleMapsReviewScraper:
 
     def search_location(self, query: str) -> bool:
         try:
-            self.driver.get(f"https://www.google.com/maps/search/{query.replace(' ', '+')}")
+            if query.startswith(("http://", "https://")):
+                url = query
+            else:
+                url = f"https://www.google.com/maps/search/{query.replace(' ', '+')}"
+            self.driver.get(url)
             jitter(3, 5)
             return True
         except Exception as e:
@@ -327,7 +331,38 @@ def run():
     parser.add_argument("-n", "--target", type=int, default=20)
     parser.add_argument("-o", "--output", default="dataset_maritim_sulsel.csv")
     parser.add_argument("--headless", action="store_true")
+    parser.add_argument("--only", nargs="+", default=None,
+                        help="Scrape hanya nama lokasi ini (exact, case-insensitive). Boleh multi.")
+    parser.add_argument("--skip-existing", action="store_true",
+                        help="Skip lokasi yang sudah punya >= target ulasan di file output.")
     args = parser.parse_args()
+
+    # Filter destinasi berdasarkan flag --only dan --skip-existing
+    dests = DESTINATIONS
+    if args.only:
+        wanted = {n.strip().lower() for n in args.only}
+        matched = [d for d in dests if d["name"].lower() in wanted]
+        missing = wanted - {d["name"].lower() for d in matched}
+        if missing:
+            log.warning(f"--only: nama tidak ditemukan di DESTINATIONS: {sorted(missing)}")
+        if not matched:
+            log.error("Tidak ada destinasi yang match --only. Keluar.")
+            return
+        dests = matched
+
+    if args.skip_existing:
+        existing = count_existing_reviews(args.output)
+        before = len(dests)
+        dests = [d for d in dests if existing.get(d["name"], 0) < args.target]
+        skipped = before - len(dests)
+        if skipped:
+            log.info(f"--skip-existing: {skipped} lokasi sudah >= {args.target} ulasan, dilewati.")
+
+    if not dests:
+        log.info("Tidak ada lokasi untuk di-scrape (semua sudah lengkap?). Keluar.")
+        return
+
+    log.info(f"Target: {len(dests)} lokasi x {args.target} ulasan -> {args.output}")
 
     options = Options()
     if args.headless:
@@ -341,8 +376,8 @@ def run():
     
     total_all = 0
     try:
-        for i, dest in enumerate(DESTINATIONS, 1):
-            log.info(f"[{i}/{len(DESTINATIONS)}] === {dest['name']} ({dest['category']}) ===")
+        for i, dest in enumerate(dests, 1):
+            log.info(f"[{i}/{len(dests)}] === {dest['name']} ({dest['category']}) ===")
             if scraper.search_location(dest['query']):
                 if scraper.open_reviews_tab():
                     scraper.scroll_to_load_reviews()
