@@ -1,8 +1,8 @@
-Topik 0: air, jalan, terjun, kurang, lokasi, hujan, akses, menuju, tempat, hanya, musim, masuk
-Topik 1: pulau, pantai, indah, pasir, laut, putih, tempat, bagus, karang, kapal, sampah, makassar
-Topik 2: tempat, toraja, hanya, batu, pengunjung, masuk, satu, wisata, sekitar, adalah, masyarakat, lagi
-Topik 3: danau, keluarga, perahu, kolam, teman, bersama, tempat, phinisi, desa, ikan, anak, orang
-Topik 4: pantai, tempat, wisata, alam, cukup, menikmati, cocok, kota, air, pemandangan, tersedia, satu
-Topik 5: makassar, sejarah, tempat, museum, benteng, rumah, kota, kerajaan, menjadi, wisata, merupakan, adalah
-Topik 6: bagus, mau, tempatnya, keren, disini, lagi, pantai, kesini, tempat, indah, bawa, air
-Topik 7: masuk, bagus, tempat, tiket, harga, anak, bersih, parkir, tempatnya, bayar, jalan, makanan
+Topik 0: air, terjun, jalan, airnya, alam, indah, pemandangan, akses, lokasi, wisata, sejuk, tempat
+Topik 1: tempat, bagus, tempatnya, keren, hari, indah, bersih, baik, nyaman, kurang, luar, biasa
+Topik 2: pulau, indah, makassar, kota, pemandangan, rammang, laut, tempat, sekitar, dapat, karst, ikan
+Topik 3: tempat, sejarah, satu, adalah, salah, museum, rumah, adat, bangunan, makassar, kota, kerajaan
+Topik 4: danau, perahu, makassar, masjid, perjalanan, kesini, tebing, kota, phinisi, kapal, naik, melihat
+Topik 5: pantai, tempat, wisata, keluarga, cukup, pengunjung, cocok, fasilitas, menikmati, pasir, indah, satu
+Topik 6: gunung, puncak, hutan, toraja, jalur, sulawesi, wisata, selatan, satu, alam, salah, pos
+Topik 7: masuk, bagus, tempat, harga, mau, tiket, parkir, biaya, makanan, hanya, orang, bayar

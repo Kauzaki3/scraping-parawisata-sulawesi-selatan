@@ -33,3 +33,10 @@ desktop.ini
 
 # Temporary scraping output
 ~$*
+.Rproj.user
+.positai
+
+# Secrets — JANGAN pernah commit
+.Renviron
+*.Renviron
+.env.local

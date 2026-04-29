@@ -50,6 +50,10 @@ DESTINATIONS: List[Dict[str, str]] = [
     {"name": "Benteng Somba Opu", "query": "Benteng Somba Opu Makassar", "category": "Sejarah"},
     {"name": "Museum Kota Makassar", "query": "Museum Kota Makassar", "category": "Sejarah"},
     {"name": "Bugis Waterpark", "query": "Bugis Waterpark Makassar", "category": "Hiburan"},
+    {"name": "Makam Pangeran Diponegoro", "query": "Makam Pangeran Diponegoro Makassar", "category": "Sejarah"},
+    {"name": "Pantai Tanjung Bayang", "query": "Pantai Tanjung Bayang Makassar", "category": "Bahari"},
+    {"name": "Pulau Lae-Lae", "query": "Pulau Lae-Lae Makassar", "category": "Bahari"},
+    {"name": "Desa Wisata Lakkang", "query": "Desa Wisata Lakkang Makassar", "category": "Budaya"},
 
     # --- GOWA & TAKALAR ---
     {"name": "Malino Highlands", "query": "Malino Highlands Gowa", "category": "Alam"},
@@ -63,6 +67,19 @@ DESTINATIONS: List[Dict[str, str]] = [
     {"name": "Pantai Galesong", "query": "Wisata Pantai Galesong Takalar", "category": "Bahari"},
     {"name": "Pantai Topejawa", "query": "Pantai Topejawa Takalar", "category": "Bahari"},
     {"name": "Pulau Sanrobengi", "query": "Pulau Sanrobengi Takalar", "category": "Bahari"},
+    {"name": "Gunung Bawakaraeng", "query": "Gunung Bawakaraeng Gowa", "category": "Alam"},
+    {"name": "Gunung Lompobattang", "query": "Gunung Lompobattang Gowa", "category": "Alam"},
+    {"name": "Bulu Baria", "query": "Bulu Baria Gowa", "category": "Alam"},
+    {"name": "Bulu Maccini", "query": "Bulu Maccini Gowa", "category": "Alam"},
+    {"name": "Bulu Batila", "query": "Bulu Batila Gowa", "category": "Alam"},
+    {"name": "Puncak Tinambung", "query": "Puncak Tinambung Gowa", "category": "Alam"},
+    {"name": "Bulu Jene", "query": "Bulu Jene Gowa", "category": "Alam"},
+    {"name": "Air Terjun Ketemu Jodoh", "query": "Air Terjun Ketemu Jodoh Gowa", "category": "Alam"},
+    {"name": "Danau Mawang", "query": "Danau Mawang Gowa", "category": "Alam"},
+    {"name": "Bendungan Kampili", "query": "Bendungan Kampili Gowa", "category": "Alam"},
+    {"name": "Makam Sultan Hasanuddin", "query": "Makam Sultan Hasanuddin Gowa", "category": "Sejarah"},
+    {"name": "Pantai Puntondo", "query": "Pantai Puntondo Takalar", "category": "Bahari"},
+    {"name": "Kepulauan Tanakeke", "query": "Kepulauan Tanakeke Takalar", "category": "Bahari"},
 
     # --- MAROS & PANGKEP (Geopark UNESCO) ---
     {"name": "Rammang-Rammang", "query": "Rammang Rammang Maros", "category": "Alam"},
@@ -77,6 +94,16 @@ DESTINATIONS: List[Dict[str, str]] = [
     {"name": "Pulau Camba-Cambang", "query": "Pulau Camba-Cambang Pangkep", "category": "Bahari"},
     {"name": "Gua Kalibbong Alloa", "query": "Gua Kalibbong Alloa Pangkep", "category": "Alam"},
     {"name": "Hutan Pinus Batulappa", "query": "Hutan Pinus Batulappa Pangkep", "category": "Alam"},
+    {"name": "Bulu Makkaro", "query": "Bulu Makkaro Maros", "category": "Alam"},
+    {"name": "Bulu Biru", "query": "Bulu Biru Maros", "category": "Alam"},
+    {"name": "Gua Salukang Kallang", "query": "Gua Salukang Kallang Maros", "category": "Alam"},
+    {"name": "Leang Pute", "query": "Leang Pute Maros", "category": "Alam"},
+    {"name": "Kampung Karst Salenrang", "query": "Kampung Karst Salenrang Maros", "category": "Alam"},
+    {"name": "Gunung Bulusaraung", "query": "Gunung Bulusaraung Pangkep", "category": "Alam"},
+    {"name": "Bulu Sorongan", "query": "Bulu Sorongan Pangkep", "category": "Alam"},
+    {"name": "Gunung Tondong Karuai", "query": "Gunung Tondong Karuai Pangkep", "category": "Alam"},
+    {"name": "Gua Leang Pa'bandengang", "query": "Gua Leang Pa'bandengang Pangkep", "category": "Sejarah"},
+    {"name": "Pulau Badi", "query": "Pulau Badi Pangkep", "category": "Bahari"},
 
     # --- TANA TORAJA & TORAJA UTARA ---
     {"name": "Ke'te Kesu", "query": "Kete Kesu Toraja Utara", "category": "Budaya"},
@@ -91,6 +118,13 @@ DESTINATIONS: List[Dict[str, str]] = [
     {"name": "Agrowisata Pango-Pango", "query": "Pango-Pango Makale Tana Toraja", "category": "Alam"},
     {"name": "Makam Suaya", "query": "Makam Raja Suaya Tana Toraja", "category": "Sejarah"},
     {"name": "Sarira Puncak", "query": "Gunung Sarira Tana Toraja", "category": "Alam"},
+    {"name": "Gunung Sesean", "query": "Gunung Sesean Toraja Utara", "category": "Alam"},
+    {"name": "Buntu Sarira", "query": "Buntu Sarira Toraja Utara", "category": "Alam"},
+    {"name": "Buntu Sopai", "query": "Buntu Sopai Toraja Utara", "category": "Alam"},
+    {"name": "Puncak Lolai (To' Tombi)", "query": "Puncak Lolai To Tombi Toraja Utara", "category": "Alam"},
+    {"name": "Pasar Bolu Rantepao", "query": "Pasar Bolu Rantepao Toraja Utara", "category": "Budaya"},
+    {"name": "Gunung Karua", "query": "Gunung Karua Tana Toraja", "category": "Alam"},
+    {"name": "Desa Wisata Kole Sawangan", "query": "Desa Wisata Kole Sawangan Tana Toraja", "category": "Sejarah"},
 
     # --- BULUKUMBA & SELAYAR ---
     {"name": "Pantai Bira", "query": "Pantai Tanjung Bira Bulukumba", "category": "Bahari"},
@@ -109,6 +143,11 @@ DESTINATIONS: List[Dict[str, str]] = [
     {"name": "Pulau Bahuluang", "query": "Pulau Bahuluang Selayar", "category": "Bahari"},
     {"name": "Pulau Gusung Selayar", "query": "Pulau Gusung Selayar", "category": "Bahari"},
     {"name": "Gua Balira", "query": "Gua Balira Selayar", "category": "Alam"},
+    {"name": "Puncak Kahayya", "query": "Puncak Kahayya Bulukumba", "category": "Alam"},
+    {"name": "Pantai Lemo Lemo", "query": "Pantai Lemo Lemo Bulukumba", "category": "Bahari"},
+    {"name": "Air Terjun Simpassai", "query": "Air Terjun Simpassai Bulukumba", "category": "Alam"},
+    {"name": "Air Terjun Cintaa", "query": "Air Terjun Cintaa Bulukumba", "category": "Sejarah"},
+    {"name": "Pantai Baloiya", "query": "Pantai Baloiya Selayar", "category": "Bahari"},
 
     # --- BONE, SOPPENG, WAJO, SINJAI (BOSOWASIPPU) ---
     {"name": "Gua Mampu", "query": "Objek Wisata Gua Mampu Bone", "category": "Alam"},
@@ -122,6 +161,12 @@ DESTINATIONS: List[Dict[str, str]] = [
     {"name": "Mangrove Tongke-Tongke", "query": "Mangrove Tongke-Tongke Sinjai", "category": "Alam"},
     {"name": "Pulau Larearea", "query": "Pulau Larearea Sinjai", "category": "Bahari"},
     {"name": "Pulau Sembilan Sinjai", "query": "Kepulauan Sembilan Sinjai", "category": "Bahari"},
+    {"name": "Puncak Bulu Tanah", "query": "Puncak Bulu Tanah Bone", "category": "Alam"},
+    {"name": "Puncak Pusuloe", "query": "Puncak Pusuloe Bone", "category": "Alam"},
+    {"name": "Puncak Gunung Sewo", "query": "Puncak Gunung Sewo Soppeng", "category": "Alam"},
+    {"name": "Pusat Kerajinan Sutera Sengkang", "query": "Pusat Kerajinan Sutera Sengkang Wajo", "category": "Budaya"},
+    {"name": "Bulu Saukang", "query": "Bulu Saukang Sinjai", "category": "Alam"},
+    {"name": "Kawasan Adat Karampuang", "query": "Kawasan Adat Karampuang Sinjai", "category": "Sejarah"},
 
     # --- SIDRAP, PINRANG, PAREPARE, BARRU ---
     {"name": "Puncak Bila", "query": "Taman Wisata Puncak Bila Sidrap", "category": "Hiburan"},
@@ -136,6 +181,12 @@ DESTINATIONS: List[Dict[str, str]] = [
     {"name": "Pulau Dutungan", "query": "Pulau Dutungan Barru", "category": "Bahari"},
     {"name": "Pulau Pannikiang", "query": "Pulau Pannikiang Barru", "category": "Bahari"},
     {"name": "Air Terjun Waesae", "query": "Air Terjun Waesae Barru", "category": "Alam"},
+    {"name": "Puncak Karomba", "query": "Puncak Karomba Pinrang", "category": "Alam"},
+    {"name": "Air Terjun Karawa", "query": "Air Terjun Karawa Pinrang", "category": "Alam"},
+    {"name": "Pantai Lumpue", "query": "Pantai Lumpue Parepare", "category": "Bahari"},
+    {"name": "Monumen Cinta Sejati Habibie Ainun", "query": "Monumen Cinta Sejati Habibie Ainun Parepare", "category": "Sejarah"},
+    {"name": "Gunung Nepo", "query": "Gunung Nepo Barru", "category": "Alam"},
+    {"name": "Gunung Galung", "query": "Gunung Galung Barru", "category": "Alam"},
 
     # --- LUWU RAYA & ENREKANG ---
     {"name": "Buntu Kabobong", "query": "Gunung Nona Enrekang", "category": "Alam"},
@@ -152,6 +203,17 @@ DESTINATIONS: List[Dict[str, str]] = [
     {"name": "Pulau Bulupoloe", "query": "Pulau Bulupoloe Luwu Timur", "category": "Bahari"},
     {"name": "Permandian Tamboke", "query": "Permandian Tamboke Luwu Utara", "category": "Alam"},
     {"name": "Sungai Meli", "query": "Wisata Sungai Meli Luwu Utara", "category": "Alam"},
+    {"name": "Gunung Latimojong", "query": "Gunung Latimojong Enrekang", "category": "Alam"},
+    {"name": "Buntu Datu", "query": "Buntu Datu Enrekang", "category": "Alam"},
+    {"name": "Buntu Pando", "query": "Buntu Pando Enrekang", "category": "Alam"},
+    {"name": "Air Terjun Kalimbong Alo", "query": "Air Terjun Kalimbong Alo Enrekang", "category": "Alam"},
+    {"name": "Lo'ko Bubau", "query": "Lo'ko Bubau Enrekang", "category": "Alam"},
+    {"name": "Gunung Sinaji", "query": "Gunung Sinaji Luwu", "category": "Alam"},
+    {"name": "Gunung Balease", "query": "Gunung Balease Luwu Utara", "category": "Alam"},
+    {"name": "Gunung Kambuno", "query": "Gunung Kambuno Luwu Utara", "category": "Alam"},
+    {"name": "Pegunungan Verbeek", "query": "Pegunungan Verbeek Luwu Timur", "category": "Alam"},
+    {"name": "Masjid Tua Palopo", "query": "Masjid Tua Palopo", "category": "Sejarah"},
+    {"name": "Desa Wisata Kambo", "query": "Desa Wisata Kambo Palopo", "category": "Budaya"},
 
     # --- JENEPONTO & BANTAENG ---
     {"name": "Air Terjun Tama'lulua", "query": "Air Terjun Tama'lulua Jeneponto", "category": "Alam"},
@@ -160,7 +222,12 @@ DESTINATIONS: List[Dict[str, str]] = [
     {"name": "Hutan Pinus Rombeng", "query": "Hutan Pinus Rombeng Bantaeng", "category": "Alam"},
     {"name": "Pantai Marina", "query": "Pantai Marina Bantaeng", "category": "Bahari"},
     {"name": "Air Terjun Bissappu", "query": "Air Terjun Bissappu Bantaeng", "category": "Alam"},
-    {"name": "Butta Toa", "query": "Wisata Butta Toa Bantaeng", "category": "Budaya"}
+    {"name": "Butta Toa", "query": "Wisata Butta Toa Bantaeng", "category": "Budaya"},
+    {"name": "Pantai Kassi", "query": "Pantai Kassi Jeneponto", "category": "Bahari"},
+    {"name": "Air Terjun Bossolo", "query": "Air Terjun Bossolo Jeneponto", "category": "Alam"},
+    {"name": "Gunung Loka", "query": "Gunung Loka Bantaeng", "category": "Alam"},
+    {"name": "Permandian Alam Eremerasa", "query": "Permandian Alam Eremerasa Bantaeng", "category": "Alam"},
+    {"name": "Desa Wisata Campaga", "query": "Desa Wisata Campaga Bantaeng", "category": "Budaya"}
 ]
 
 # -----------------------------------------------------------------------------
